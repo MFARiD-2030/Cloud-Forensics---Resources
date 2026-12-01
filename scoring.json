@@ -1,0 +1,36 @@
+{
+ "original": {
+  "PICERL": 5,
+  "NIST SP 800-61r3": 8,
+  "ISO/IEC 27043": 6,
+  "Martini and Choo": 5,
+  "CF-DFIM": 16
+ },
+ "drop_saudi": {
+  "PICERL": 5,
+  "NIST SP 800-61r3": 8,
+  "ISO/IEC 27043": 6,
+  "Martini and Choo": 5,
+  "CF-DFIM": 14
+ },
+ "generic_only": {
+  "PICERL": 5,
+  "NIST SP 800-61r3": 7,
+  "ISO/IEC 27043": 6,
+  "Martini and Choo": 3,
+  "CF-DFIM": 10
+ },
+ "cfdfim_unproven_partial": {
+  "PICERL": 5,
+  "NIST SP 800-61r3": 8,
+  "ISO/IEC 27043": 6,
+  "Martini and Choo": 5,
+  "CF-DFIM": 11
+ },
+ "perturbation": {
+  "cf_first_strict_pct": 99.59,
+  "tie_pct": 0.34,
+  "mean_margin": 5.4944,
+  "min_margin": -2
+ }
+}

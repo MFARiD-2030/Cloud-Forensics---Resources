@@ -1,0 +1,32 @@
+{
+ "_description": "Parameters of the CF-DFIM simulation (Table XV). Changing any value changes the results; the values below are the ones used in the paper.",
+ "seed_start": 1000,
+ "runs": 30,
+ "days": 7,
+ "benign_identities": 25,
+ "benign_mgmt_events_per_day": [2700, 3300],
+ "benign_data_events_per_day": [10000, 14000],
+ "benign_mgmt_actions": ["DescribeInstances", "ListBuckets", "GetBucketPolicy", "AssumeRole", "PutMetricData", "RunInstances", "CreateTags", "ListUsers"],
+ "benign_data_actions": ["GetObject", "PutObject"],
+ "data_prefixes": ["customers/", "static/", "reports/", "backups/"],
+ "pii_prefix": "customers/",
+ "object_space": 50000,
+ "attack_start_day": [2, 4],
+ "attack_start_offset_max_s": 43200,
+ "attack_gap_s": [5, 120],
+ "enumeration_actions": ["GetCallerIdentity", "ListUsers", "ListBuckets", "DescribeInstances", "DescribeRegions", "ListRoles"],
+ "exfil_objects": [600, 2000],
+ "exfil_gap_s": [1, 4],
+ "exfil_share_leaked_key": 0.6,
+ "mining_instances": [4, 10],
+ "mining_instance_type": "p3.8xlarge@me-unused-1",
+ "chunk_seconds": 3600,
+ "tampered_chunks": 3,
+ "configurations": {
+  "Baseline (no CF-DFIM readiness)": {"data_events": false, "forensic_copy": false, "pivot": false},
+  "CF-DFIM, full":                   {"data_events": true,  "forensic_copy": true,  "pivot": true},
+  "CF-DFIM without data events":     {"data_events": false, "forensic_copy": true,  "pivot": true},
+  "CF-DFIM without forensic copy":   {"data_events": true,  "forensic_copy": false, "pivot": true},
+  "CF-DFIM without identity pivot":  {"data_events": true,  "forensic_copy": true,  "pivot": false}
+ }
+}

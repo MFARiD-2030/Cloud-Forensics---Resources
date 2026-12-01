@@ -1,0 +1,68 @@
+{
+ "seed": 1000,
+ "results": {
+  "Baseline (no CF-DFIM readiness)": {
+   "recall": 0.009825327510917031,
+   "precision": 1.0,
+   "scope": 0.0,
+   "backdoor": false,
+   "tamper_detect": 1.0,
+   "false_alarm": 0,
+   "phases": 2,
+   "keys_identified": [
+    "AKIALEAKED0001"
+   ]
+  },
+  "CF-DFIM, full": {
+   "recall": 1.0,
+   "precision": 1.0,
+   "scope": 1.0,
+   "backdoor": true,
+   "tamper_detect": 1.0,
+   "false_alarm": 0,
+   "phases": 5,
+   "keys_identified": [
+    "AKIABACK113418",
+    "AKIALEAKED0001"
+   ]
+  },
+  "CF-DFIM without data events": {
+   "recall": 0.02074235807860262,
+   "precision": 1.0,
+   "scope": 0.0,
+   "backdoor": true,
+   "tamper_detect": 1.0,
+   "false_alarm": 0,
+   "phases": 4,
+   "keys_identified": [
+    "AKIABACK113418",
+    "AKIALEAKED0001"
+   ]
+  },
+  "CF-DFIM without forensic copy": {
+   "recall": 0.02074235807860262,
+   "precision": 1.0,
+   "scope": 0.0,
+   "backdoor": true,
+   "tamper_detect": 1.0,
+   "false_alarm": 0,
+   "phases": 4,
+   "keys_identified": [
+    "AKIABACK113418",
+    "AKIALEAKED0001"
+   ]
+  },
+  "CF-DFIM without identity pivot": {
+   "recall": 0.5982532751091703,
+   "precision": 1.0,
+   "scope": 0.600891861761427,
+   "backdoor": false,
+   "tamper_detect": 1.0,
+   "false_alarm": 0,
+   "phases": 3,
+   "keys_identified": [
+    "AKIALEAKED0001"
+   ]
+  }
+ }
+}

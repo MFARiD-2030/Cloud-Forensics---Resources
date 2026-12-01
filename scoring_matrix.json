@@ -1,0 +1,18 @@
+{
+ "_description": "Ratings from Table XVI of the paper (author judgement, documented per cell in Table XVI). Full = 2, Partial = 1, None = 0. Model order matters for the random perturbation test.",
+ "levels": {"Full": 2, "Partial": 1, "None": 0},
+ "criteria": ["Forensic readiness", "Cloud evidence sources by service model", "Evidence-preserving containment", "CSP cooperation and escalation", "Chain of custody and admissibility", "Incident response integration", "Saudi regulatory obligations", "Lessons-learned feedback loop"],
+ "ratings": {
+  "PICERL":           ["None", "None", "Partial", "None", "None", "Full", "None", "Full"],
+  "NIST SP 800-61r3": ["Partial", "None", "Partial", "Partial", "Partial", "Full", "None", "Full"],
+  "ISO/IEC 27043":    ["Full", "None", "None", "None", "Full", "Partial", "None", "Partial"],
+  "Martini and Choo": ["Partial", "Partial", "None", "Partial", "Partial", "None", "None", "Partial"],
+  "CF-DFIM":          ["Full", "Full", "Full", "Full", "Full", "Full", "Full", "Full"]
+ },
+ "variants": {
+  "without_saudi": ["Saudi regulatory obligations"],
+  "generic_only_excludes": ["Cloud evidence sources by service model", "CSP cooperation and escalation", "Saudi regulatory obligations"],
+  "cfdfim_partial_where_untested": ["Evidence-preserving containment", "CSP cooperation and escalation", "Incident response integration", "Saudi regulatory obligations", "Lessons-learned feedback loop"]
+ },
+ "perturbation": {"draws": 10000, "seed": 42, "step_choices": [-1, 0, 0, 1]}
+}

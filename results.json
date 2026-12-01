@@ -1,0 +1,97 @@
+{
+ "runs": 30,
+ "events_per_run_mean": 105773.3,
+ "attack_events_per_run_mean": 1240.3333333333333,
+ "configs": {
+  "Baseline (no CF-DFIM readiness)": {
+   "recall": [
+    0.8,
+    0.2
+   ],
+   "precision": [
+    100.0,
+    0.0
+   ],
+   "scope": [
+    0.0,
+    0.0
+   ],
+   "backdoor": 0,
+   "tamper_detect": 100.0,
+   "false_alarms": 0,
+   "phases_of_5": 2
+  },
+  "CF-DFIM, full": {
+   "recall": [
+    100.0,
+    0.0
+   ],
+   "precision": [
+    100.0,
+    0.0
+   ],
+   "scope": [
+    100.0,
+    0.0
+   ],
+   "backdoor": 100,
+   "tamper_detect": 100.0,
+   "false_alarms": 0,
+   "phases_of_5": 5
+  },
+  "CF-DFIM without data events": {
+   "recall": [
+    1.6,
+    0.5
+   ],
+   "precision": [
+    100.0,
+    0.0
+   ],
+   "scope": [
+    0.0,
+    0.0
+   ],
+   "backdoor": 100,
+   "tamper_detect": 100.0,
+   "false_alarms": 0,
+   "phases_of_5": 4
+  },
+  "CF-DFIM without forensic copy": {
+   "recall": [
+    1.6,
+    0.5
+   ],
+   "precision": [
+    100.0,
+    0.0
+   ],
+   "scope": [
+    0.0,
+    0.0
+   ],
+   "backdoor": 100,
+   "tamper_detect": 100.0,
+   "false_alarms": 0,
+   "phases_of_5": 4
+  },
+  "CF-DFIM without identity pivot": {
+   "recall": [
+    59.9,
+    0.1
+   ],
+   "precision": [
+    100.0,
+    0.0
+   ],
+   "scope": [
+    60.0,
+    0.0
+   ],
+   "backdoor": 0,
+   "tamper_detect": 100.0,
+   "false_alarms": 0,
+   "phases_of_5": 3
+  }
+ }
+}
